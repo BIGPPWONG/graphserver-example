@@ -1,0 +1,15 @@
+langgraph>=0.2.6
+langchain>=0.3.19
+langchain-openai>=0.1.0
+python-dotenv>=1.0.1
+langgraph-sdk>=0.1.57
+langgraph-cli
+langgraph-api
+fastapi
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+e2b-desktop
+
+[dev]
+mypy>=1.11.1
+ruff>=0.6.1
